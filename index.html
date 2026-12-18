@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alumni360 AI | Gen Z Learners</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="shell">
+<aside id="sidebar">
+  <div class="brand"><div class="logo">A<span>360</span></div><div><strong>Alumni360<span class="ai"> AI</span></strong><small>GEN Z LEARNERS</small></div></div>
+  <div class="workspace"><div class="workspace-icon">G</div><div><b>Academic intelligence</b><small>Institutional dashboard</small></div></div>
+  <nav id="nav" aria-label="Dashboard modules"></nav>
+  <div class="aside-foot"><span class="dot"></span> Synthetic data workspace<br><small>Private demonstration</small></div>
+</aside>
+<div class="app">
+<header class="topbar"><button aria-label="Toggle navigation" id="menu" class="icon-button mobile">☰</button><div class="crumb">Alumni360 AI <span>/</span> <b id="crumb">Executive overview</b></div><div class="top-actions"><span class="demo"><span class="dot"></span> Demo dataset</span><button id="download" class="button outline">↧ Export report</button><div class="avatar" title="Gen Z Learners">GZ</div></div></header>
+<main>
+<div class="title-row"><div><div class="eyebrow">MBA ALUMNI INTELLIGENCE</div><h1 id="heading">Executive overview</h1><p id="subtitle"></p></div><button class="button primary" id="askButton">✧ Ask management assistant</button></div>
+<section class="filterbar" aria-label="Dataset filters"><div class="filter-heading">Filter by</div><div class="filters" id="filters"></div><button class="reset" id="reset">Reset filters</button></section>
+<div class="scope" id="scope"></div>
+<div id="out"></div>
+<footer>Alumni360 AI · Gen Z Learners <span>Transforming Alumni Experience into Academic Excellence</span></footer>
+</main></div></div>
+<dialog id="exportDialog"><form method="dialog"><div class="dialog-title"><h2>Export current cohort</h2><button class="icon-button" value="cancel" aria-label="Close">×</button></div><p>Exports reflect the current filters. All included alumni profiles are synthetic.</p><div class="export-actions"><button class="button primary" type="button" onclick="exportSummary()">KPI & skill evidence CSV</button><button class="button outline" type="button" onclick="exportData()">Alumni records CSV</button><button class="button outline" type="button" onclick="window.print()">Print current report</button></div></form></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
